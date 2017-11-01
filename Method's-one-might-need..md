@@ -1,13 +1,16 @@
-# Classes
+# Model Classes
 * Entity
 * Player : Entity
 * Monster : Entity
 * Item
 * Power-ups : Item
 * Weapon : Item
+* Game_Controller
 
-# Methods
-* Attack
-* block/dodge (A-level or Bonus)
-* Deal Damage
-* Monster_Attack (B/A level)
+# Model Methods
+* Attack [Entity]
+* block/dodge (A-level or Bonus) [Entity]
+* Deal Damage [Entity]
+* Monster_Attack (B/A level) [Game_Controller]
+* Power-up_Thing (A Level) [Item]
+* Is_Defeated [Entity]
