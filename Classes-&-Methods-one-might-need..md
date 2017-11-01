@@ -10,7 +10,9 @@
 # Model Methods
 * Attack [Entity]
 * block/dodge (A-level or Bonus) [Entity]
-* Deal Damage [Entity]
+* Take_Damage [Entity]
 * Monster_Attack (B/A level) [Game_Controller]
 * Power-up_Thing (A Level) [Item]
 * Is_Defeated [Entity]
+* Calculate_Score [Game_Controller]
+
