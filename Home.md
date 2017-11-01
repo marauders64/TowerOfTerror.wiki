@@ -8,4 +8,4 @@ Team members are Heather East, Jonathan Mauk, and Carlos Santana.
 
 # Game Stuff
 ## Scratchpad
-Add your code ideas [here] while we get an actual design established.(https://github.com/marauders64/TowerOfTerror/wiki/Random-Idea-Scratchpad)
+Add your code ideas [here](https://github.com/marauders64/TowerOfTerror/wiki/Random-Idea-Scratchpad) while we get an actual design established.
