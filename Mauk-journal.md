@@ -1,0 +1,3 @@
+This is the journal of Jonathan Mauk as he creates TowerOfTerror
+
+|
