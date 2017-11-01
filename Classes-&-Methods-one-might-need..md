@@ -1,3 +1,9 @@
+# View Classes
+* 
+
+# View Methods
+*
+
 # Model Classes
 * Entity
 * Player : Entity
@@ -11,6 +17,7 @@
 * Attack [Entity]
 * block/dodge (A-level or Bonus) [Entity]
 * Take_Damage [Entity]
+* Move [Entity]
 * Monster_Attack (B/A level) [Game_Controller]
 * Power-up_Thing (A Level) [Item]
 * Is_Defeated [Entity]
