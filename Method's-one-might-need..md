@@ -1,4 +1,4 @@
-#Classes
+# Classes
 * Entity
 * Player : Entity
 * Monster : Entity
@@ -6,7 +6,7 @@
 * Power-ups : Item
 * Weapon : Item
 
-#Methods
+# Methods
 * Attack
 * block/dodge (A-level or Bonus)
 * Deal Damage
