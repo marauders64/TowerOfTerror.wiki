@@ -29,11 +29,9 @@ Cheat mode is for developer's (and instructor's) eyes only.
 # Sketch
 ToT Game Screen Concept:
 
-![ToT Game Screen Sketch](https://drive.google.com/open?id=0B9owm07aeVLrSE82VnFfV3dIV1k)
 
 ToT Title Screen Concept:
 
-![ToT Title Screen Sketch](https://drive.google.com/open?id=0B9owm07aeVLrbl9JaXhjMVhHVzg)
 
 # Features
 ## C-level
