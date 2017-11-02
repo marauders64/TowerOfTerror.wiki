@@ -17,6 +17,8 @@ Later phases of the project will include a Save button to the gameplay, allowing
 ## Scoring
 You will receive 100 points for every enemy you kill. Enemies that fall off the map contribute only 50 points. In addition, you will receive 1 point per percent of health you have remaining at the end of the level. This score is saved with the game state at the end of each level.
 
+A separate screen on the Home Menu will store the 5 highest top scores.
+
 ## Leveling vs. Difficulties
 Each level will have more or stronger enemies than the previous level. The final level will contain a single Boss enemy.  
 The easy difficulty will give the player 100% max health. Subsequent difficulty levels will reduce max health by 20%.  
@@ -43,6 +45,10 @@ Once we have an opportunity to scan, the sketch will go here.
 * Powerups
 * Final level = Boss Battle
 * Character Choice
+* High Scores
 ## EC
 * Weapon Variety
 * Networking
+
+# Technical Aspects
+This project will run on Windows 10 Desktops. It uses WPF to construct a GUI for the game. The title screen will have buttons to start a New Game, load a game state from a file, and view a brief tutorial (Help) and programmer credits (About).
