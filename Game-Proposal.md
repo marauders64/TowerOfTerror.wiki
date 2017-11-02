@@ -1,5 +1,6 @@
 # Introduction
 You've been wandering aimlessly in the vast, untamed wilderness for the last 24 hours. You've run out of food and water, and all you have is the heavy stick you left your house with. It looks like this is the end.  
+
 Suddenly, in the distance, you see a tall tower with lit torches and an open door. You shamble over, hoping to finally find shelter from the elements. Inside, however, you find that a horde of enemies stands between you and the banquet hall.
 
 Welcome to Tower of Terror, a fast-paced survival game designed to test your wits and reflexes. On each level of the deadly dungeon, you must fight through a group of enemies who are angry that someone has invaded their lair. Only by clearing every floor can you draw closer to the banquet hall. Escape is not an option. You must fight for your food...
