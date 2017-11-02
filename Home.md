@@ -1,6 +1,4 @@
-Welcome to the TowerOfTerror wiki!
-
-Team members are Heather East, Jonathan Mauk, and Carlos Santana.
+![Home Screen]()
 
 # Game Documentation
 [Game Proposal](https://github.com/marauders64/TowerOfTerror/wiki/Game-Proposal)  
