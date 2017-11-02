@@ -37,6 +37,7 @@ Once we have an opportunity to scan, the sketch will go here.
 * Difficulty
 * Autosave
 * Cheat Mode
+* High Scores
 ## B-level
 * Sounds
 * Levels
@@ -45,7 +46,6 @@ Once we have an opportunity to scan, the sketch will go here.
 * Powerups
 * Final level = Boss Battle
 * Character Choice
-* High Scores
 ## EC
 * Weapon Variety
 * Networking
