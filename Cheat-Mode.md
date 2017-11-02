@@ -1,6 +1,1 @@
-# Cheat Mode Features
-All damage is canceled: the player cannot lose health.
-In return, the score is set to 0, and the game will not save.
-
-# Activating Cheat Mode
-The current plan is to toggle cheat mode by pressing the 'C' key on the Title Screen.
+Nothing to see here[...](https://github.com/marauders64/TowerOfTerror/wiki/Santana-Journal)
