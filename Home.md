@@ -4,8 +4,9 @@ Team members are Heather East, Jonathan Mauk, and Carlos Santana.
 
 # Game Documentation
 [Game Proposal](https://github.com/marauders64/TowerOfTerror/wiki/Game-Proposal)  
-[Road Map](https://github.com/marauders64/TowerOfTerror/wiki/Road-Map)
-[Screen Shots](https://github.com/marauders64/TowerOfTerror/wiki/Screen-Shots)
+[Road Map](https://github.com/marauders64/TowerOfTerror/wiki/Road-Map)  
+[Screen Shots](https://github.com/marauders64/TowerOfTerror/wiki/Screen-Shots)  
+[Test Plan](https://github.com/marauders64/TowerOfTerror/wiki/Test-Plan-(Heather-East))
 
 # Journals
 [East Journal](https://github.com/marauders64/TowerOfTerror/wiki/East-Journal)  
