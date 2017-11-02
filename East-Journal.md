@@ -5,4 +5,4 @@ This is Heather East's journal for Tower of Terror
 |11/1/2017|Team brainstorming session||
 ||Collectively completed proposal||
 ||Created sketches of game and title screens||
-||Started GUI xaml and cs design sketches|total: 2.5 hrs|
+||Started a preliminary list of GUI xaml and C# requirements|total: 2.5 hrs|
