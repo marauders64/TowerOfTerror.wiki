@@ -1,4 +1,4 @@
-![Home Screen]()
+![Home Screen](https://github.com/marauders64/TowerOfTerror/blob/master/ToT.titlescreen.jpg)
 
 # Game Documentation
 [Game Proposal](https://github.com/marauders64/TowerOfTerror/wiki/Game-Proposal)  
