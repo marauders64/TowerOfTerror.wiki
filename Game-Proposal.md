@@ -20,7 +20,7 @@ You will receive 100 points for every enemy you kill. Enemies that fall off the 
 ## Leveling vs. Difficulties
 Each level will have more or stronger enemies than the previous level. The final level will contain a single Boss enemy.  
 The easy difficulty will give the player 100% max health. Subsequent difficulty levels will reduce max health by 20%.  
-Cheat mode is for developer's (and instructor's) eyes only[.](https://github.com/marauders64/TowerOfTerror/wiki/Cheat-Mode)
+Cheat mode is for developer's (and instructor's) eyes only.
 
 
 # Sketch
