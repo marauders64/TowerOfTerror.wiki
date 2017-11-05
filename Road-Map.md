@@ -36,4 +36,5 @@
 |Inventory management functional|1|
 |Items added to sidebar|1a|
 |Items affect character status when clicked|1b|
+|Items disappear from inventory when used|1c|
 
