@@ -1,1 +1,0 @@
-Nothing to see here[...](https://github.com/marauders64/TowerOfTerror/wiki/Santana-Journal)
