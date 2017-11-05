@@ -1,9 +1,9 @@
 ![Home Screen](https://github.com/marauders64/TowerOfTerror/blob/master/ToT.titlescreen.jpg)
 
 # Game Documentation
+[Game Design](https://github.com/marauders64/TowerOfTerror/wiki/Game-Design)
 [Game Proposal](https://github.com/marauders64/TowerOfTerror/wiki/Game-Proposal)  
 [Game Specification](https://github.com/marauders64/TowerOfTerror/wiki/Game-Specification-Document)  
-[Road Map](https://github.com/marauders64/TowerOfTerror/wiki/Road-Map)  
 [Screen Shots](https://github.com/marauders64/TowerOfTerror/wiki/Screen-Shots)  
 [Test Plan](https://github.com/marauders64/TowerOfTerror/wiki/Test-Plan-(Heather-East))
 
