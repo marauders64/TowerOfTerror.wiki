@@ -4,14 +4,15 @@ Dump all your implementation ideas here during the brainstorming phase and we ca
 
 Health algorithm: 
 * Basic health = 100
-* Damage done would be enemyAttackPower/Defense
+* Damage done would be opponentPower/hostDefense
 * Health after attack would be 100 - damage
 
 Attack algorithm:
+* Basic attack = Power attribute
 * strength + weaponPower * criticalMultiplier
 
 Cheat mode:
 * hidden mode: press C on the start screen to enable Cheat mode
 
 Scoring mechanism:
-* end health * multiplier
+* (100 * enemies killed) + (50 * enemies pushed) + (health leftover)
