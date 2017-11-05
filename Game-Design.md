@@ -6,3 +6,4 @@ All of the pages concerning Design are stored here.
 [Serialization]()  
 
 # [Road Map](https://github.com/marauders64/TowerOfTerror/wiki/Road-Map)
+The Road Map shows what is accomplished at each phase of the project, along with the division of labor.
