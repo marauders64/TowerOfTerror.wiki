@@ -1,4 +1,4 @@
-This is Heather East's journal for Tower of Terror
+This is Heather East's journal for Tower of Terror.
 
 |Date|Work Done|Time Spent|
 |-|-|-|
