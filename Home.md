@@ -1,6 +1,4 @@
-![Torch](https://github.com/marauders64/TowerOfTerror/blob/master/Hub/animated_torch_sconce.gif)
 ![Game Title](https://github.com/marauders64/TowerOfTerror/blob/master/Hub/Cool%20Text%20-%20Tower%20of%20Terror%20265017376899504.png)
-![Torch](https://github.com/marauders64/TowerOfTerror/blob/master/Hub/animated_torch_sconce.gif)
 
 # Game Proposal
 [Game Proposal](https://github.com/marauders64/TowerOfTerror/wiki/Game-Proposal)  
