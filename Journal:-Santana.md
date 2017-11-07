@@ -5,4 +5,5 @@ This is Carlos Santana's journal for Tower of Terror.
 | 10.31 | Create GitHub | 30 mins. |
 | 11.1 | Fill in Project Proposal, create more pages | 2 hrs. 30 mins |
 | 11.4 | Game Specification | 3 hrs. |
-| End | Total Work Done: | 6 hrs. |
+| 11.6 | Game Model | 3 hrs. |
+| End | Total Work Done: | 9 hrs. |
