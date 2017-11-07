@@ -10,4 +10,8 @@ This is Heather East's journal for Tower of Terror.
 |11/04/2017|Team meeting: understanding and organizing Design phase requirements||
 ||Additional brainstorming, fine-tuning||
 ||Wrote detailed Road Map|total: 3 hrs|
-|||Grand total: 5.75|
+|11/06/2017|Team session||
+||Designed Serializable||
+||Updated documents|total: 2.25 hrs|
+|||Grand total: 8 hrs.|
+
