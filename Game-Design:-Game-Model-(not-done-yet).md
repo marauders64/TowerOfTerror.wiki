@@ -1,24 +1,34 @@
 #UML Design
 goes here
 
-# Abstract Classes and Interfaces
+# Enumerations, Abstract Classes, and Interfaces
+## Enum: Life
+Life contains three values:
+* Alive - an entity is Alive if their health > 0
+* Dead - an entity is Dead if their health <= 0 (allowing for overkill damage)
+* Falling - an entity is Falling if they are Alive but their position has gone outside the Canvas (or in a gap within the Canvas)
+
+## Enum: Type
+Type contains two values:
+* Character - the entity is type character
+* Enemy - the entity is type enemy
+
 ## Entity
 The Entity class is an abstract class that stores general position/health information for all living beings. This includes the character and enemies on the screen.
 
-Instance variables include:
-* Not done
-
 Properties for each entity include:
-* Id - unique integer identifier for a list of entities
 * Image - a string referring to the Image that an entity currently looks like
 * Position - a point containing the X and Y values corresponding to an entity's location on the Canvas
 * Health - an integer showing how much hit points each entity has
-* Life - a boolean field showing whether the entity is Alive (true) or Dead (false)
+* Status - returns the Life status of an entity
 * Power - an integer showing the power level of the entity
 * Defense - an integer showing the defense level of the entity
 
 Methods include:
-* Not done
+* Attack - has each entity perform its attack and registers damage done, if applicable
+* IsDead - returns whether or not the entity's Status is Dead
+* IsFalling - returns whether or not the entity's Status is Falling
+* GetKind - returns a string matching the entity's type
 
 ## Serializable
 asdf
@@ -31,8 +41,20 @@ Contains information for each "floor"
 ## Character
 Inherits from Entity. Contains all information for the player-controlled character.
 
+Properties unique to Character include:
+* Name - stores a user-provided name for the character, or "McCoy" if no name is provided.
+
+Methods unique to Character include:
+* UseItem - applies to the user the effects of the given item (once the item feature is enabled)
+
 ## Enemy
 Inherits from Entity. Contains all information for the automated enemies of a level.
+
+Instance variables unique to Enemy include:
+* id - a static number that will be incremented every time an enemy is created
+
+Properties unique to name include:
+* Id - provides an id to each Enemy by receiving the static id number.
 
 ## Item
 * Contains all information for power-ups
@@ -57,4 +79,3 @@ asdf
 * Power-up_Thing (A Level) [Item]
 * Is_Defeated [Entity]
 * Calculate_Score [Game_Controller]
-
