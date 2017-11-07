@@ -13,6 +13,12 @@ Type contains two values:
 * Character - the entity is type character
 * Enemy - the entity is type enemy
 
+## Enum: PowerUp
+Item contains three values:
+* AtkBuff - the item will amplify the character's attack
+* DefBuff - the item will amplify the character's defense
+* Heal - the item will restore some of the character's health
+
 ## Entity
 The Entity class is an abstract class that stores general position/health information for all living beings. This includes the character and enemies on the screen.
 
@@ -41,7 +47,8 @@ Contains information for each "floor"
 ## Character
 Inherits from Entity. Contains all information for the player-controlled character.
 
-Properties unique to Character include:
+Instance variables/properties for Character include:
+* Inventory - a list of items the character has won. Can be used by the UseItem method
 * Name - stores a user-provided name for the character, or "McCoy" if no name is provided.
 
 Methods unique to Character include:
@@ -50,32 +57,21 @@ Methods unique to Character include:
 ## Enemy
 Inherits from Entity. Contains all information for the automated enemies of a level.
 
-Instance variables unique to Enemy include:
+Instance variables/properties unique to Enemy include:
 * id - a static number that will be incremented every time an enemy is created
-
-Properties unique to name include:
 * Id - provides an id to each Enemy by receiving the static id number.
 
 ## Item
-* Contains all information for power-ups
+Contains all information for power-ups.
 
-## High Score
-asdf
+Instance variables/properties for Item include:
+* index - a static number that will be incremented every time an item is created
+* Index - provides an index for each item by receiving the static index number
+* Factor - a multiplier to be used in determining the effectiveness of an item
+* Type - returns the PowerUp type of each item
+
+## High Scores
+Jon will fill this out
 
 ## Game Controller
 asdf
-
-
-
-
-
-# Stuff from the separate Classes and Methods page
-## Model Methods
-* Attack [Entity]
-* block/dodge (A-level or Bonus) [Entity]
-* Take_Damage [Entity]
-* Move [Entity]
-* Monster_Attack (B/A level) [Game_Controller]
-* Power-up_Thing (A Level) [Item]
-* Is_Defeated [Entity]
-* Calculate_Score [Game_Controller]
