@@ -37,8 +37,9 @@ Methods include:
 * GetKind - returns a string matching the entity's type
 
 ## Serializable
-Serialize: convert each Property value to a string and stick them all in a List for GameController to manipulate
-Deserialize: get List of saved data (accept as parameter) and assign each Property its saved value
+To be implemented within Entity and Enemy
+* Serialize: convert each Property value to a string and stick them all in a List for GameController to manipulate
+* Deserialize: get List of saved data (accept as parameter) and assign each Property its saved value
 
 # Classes
 ## Level
