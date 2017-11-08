@@ -28,5 +28,5 @@ In return, the score is set to 0, and the game will not save.
 * Enemies on 1st floor: pure random wandering.
 * As we are able: 
      1. Enemies on 2nd floor: random wandering until Player comes within 150 pixels, which will trigger Targeting behavior
-     2. Enemies on 3rd floor: random wandering unless Player comes within the Enemy's line of vision, triggering Targeting
+     2. Enemies on 3rd floor: random wandering unless Player comes within the Enemy's line of vision, triggering Targeting behavior
      3. Boss: attack and retreat behavior, and an increase of speed after each successful hit by Player
