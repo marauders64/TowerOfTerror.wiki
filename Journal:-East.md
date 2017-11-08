@@ -13,5 +13,9 @@ This is Heather East's journal for Tower of Terror.
 |11/06/2017|Team session||
 ||Designed Serializable||
 ||Updated documents|total: 2.25 hrs|
-|||Grand total: 8 hrs.|
+|11/07/2017|Finished integrating ISerializable into Model||
+||Completed Game Specs document||
+||Completed Serialization document||
+||Began Model unit tests|total: 2 hrs.|
+|||Grand total: 10 hrs.|
 
