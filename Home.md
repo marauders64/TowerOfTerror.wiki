@@ -9,7 +9,7 @@
 [Road Map](https://github.com/marauders64/TowerOfTerror/wiki/Road-Map)  
 
 # Journals
-[East Journal](https://github.com/marauders64/TowerOfTerror/wiki/East-Journal)  
+[East Journal](https://github.com/marauders64/TowerOfTerror/wiki/Journal:-East)  
 [Mauk Journal](https://github.com/marauders64/TowerOfTerror/wiki/Mauk-Journal)  
 [Santana Journal](https://github.com/marauders64/TowerOfTerror/wiki/Santana-Journal)
 
