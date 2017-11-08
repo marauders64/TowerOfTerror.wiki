@@ -26,4 +26,5 @@
 * [ISerializable interface](https://github.com/marauders64/TowerOfTerror/blob/master/Model/Serializable.cs)
 * [Character](https://github.com/marauders64/TowerOfTerror/blob/master/Model/Character.cs)
 * [Enemy](https://github.com/marauders64/TowerOfTerror/blob/master/Model/Enemy.cs)
+* [Entity (abstract class)](https://github.com/marauders64/TowerOfTerror/blob/master/Model/Entity.cs)
 * 
