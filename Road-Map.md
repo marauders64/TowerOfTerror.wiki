@@ -5,17 +5,15 @@
 
 # Feature Releases
 ## Alpha Milestones (Not Started: Due 11/12/2017)
-|Feature|Priority|
-|-|-|
-|Display title, about, and help screens|1|
-|Start is functional and displays opening window|2|
-|Difficulty levels functional|3|
-|Game controls are functional|4|
-|Player moves|5|
-|Player attacks|6|
-|Enemy motion algorithm in response to player movement (a short burst of random movement)|7|
-|Enemy motion algorithm (targeting movement in short bursts)|8|
-|Enemies attack|9|
+|Priority|Feature|Developer|Status
+|-|-|-|-|
+|1|Display title, about, and help screens|Name|Not Started|
+|2|Start is functional and displays opening window|Name|Not Started|
+|3|Difficulty levels functional|Name|Not Started|
+|4|Moving/attacking functional|Name|Not Started|
+|5|Enemy motion algorithm in response to player movement (a short burst of random movement)|Name|Not Started|
+|6|Enemy motion algorithm (targeting movement in short bursts)|Name|Not Started|
+|7|Enemies attack|Name|Not Started|
 
 ## Beta Milestones (Not Started: Due 11/20/2017)
 |Feature|Priority|
@@ -37,4 +35,3 @@
 |Items added to sidebar|3|
 |Items affect character status when clicked|4|
 |Items disappear from inventory when used|5|
-
