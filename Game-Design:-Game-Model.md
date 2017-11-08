@@ -12,13 +12,31 @@ Type contains two values:
 * Character - the entity is type character
 * Enemy - the entity is type enemy
 
+## Enum: LevelType
+LevelType contains two values:
+* Basic - the level is one of the basic levels
+* Final - the level is the last level in the tower (maybe boss fight)
+
 ## Enum: PowerUp
 Item contains three values:
 * AtkBuff - the item will amplify the character's attack
 * DefBuff - the item will amplify the character's defense
 * Heal - the item will restore some of the character's health
 
-## Entity
+## Enum: Difficulty
+Difficulty contains three values:
+* Easy - enables easy mode in the GameController
+* Medium - enables medium mode
+* Hard - enables hard mode
+
+## Enum: AttackResult
+AttackResult contains four values:
+* Hit - the attack connected, and health is deducted
+* Miss - the attack did not connect
+* Kill - the attack hit and has eliminated an entity's last bit of health
+* Drop - the attack pushed an entity over a gap, enabling their falling logic
+
+## Abstract: Entity
 The Entity class is an abstract class that stores general position/health information for all living beings. This includes the character and enemies on the screen.
 
 Properties for each entity include:
@@ -35,14 +53,26 @@ Methods include:
 * IsFalling - returns whether or not the entity's Status is Falling
 * GetKind - returns a string matching the entity's type
 
-## Serializable
-To be implemented within Entity and Enemy
+## Interface: ISerializable
+To be implemented within Entity and Level
 * Serialize: convert each Property value to a string and stick them all in a List for GameController to manipulate
-* Deserialize: get List of saved data (accept as parameter) and assign each Property its saved value
+* Deserialize: get List of saved data (accepted as parameter) and assign each Property its saved value
 
-# Classes
+# Regular Classes
 ## Level
-Contains information for each "floor"
+Contains information for each "floor" of the dungeon.
+
+Instance variables/properties include:
+* num - an integer that serves as a unique identifier
+* Num - provides a level number to each floor, incrementing num after the creation of a floor
+* Type - returns the LevelType of the current floor
+* Enemies - a list of enemies to populate the floor
+
+Methods include:
+* FillEnemies - determines how many enemies should be on a floor
+* PlaceEntities - uses the number produced in FillEnemies to create Enemy instances and a single character instance
+* Level - instantiates the level with default values
+* LevelComplete - returns true if all the enemies on the floor have been killed
 
 ## Character
 Inherits from Entity. Contains all information for the player-controlled character.
@@ -53,6 +83,7 @@ Instance variables/properties for Character include:
 
 Methods unique to Character include:
 * UseItem - applies to the user the effects of the given item (once the item feature is enabled)
+* Character - constructor with one overload for customizable names
 
 ## Enemy
 Inherits from Entity. Contains all information for the automated enemies of a level.
@@ -60,6 +91,9 @@ Inherits from Entity. Contains all information for the automated enemies of a le
 Instance variables/properties unique to Enemy include:
 * id - a static number that will be incremented every time an enemy is created
 * Id - provides an id to each Enemy by receiving the static id number.
+
+Methods include:
+* Enemy - a constructor for the enemy class
 
 ## Item
 Contains all information for power-ups.
@@ -69,6 +103,9 @@ Instance variables/properties for Item include:
 * Index - provides an index for each item by receiving the static index number
 * Factor - a multiplier to be used in determining the effectiveness of an item
 * Type - returns the PowerUp type of each item
+
+Methods include:
+* Item - a constructor with 1 overload for the item type (default Heal)
 
 ## High Scores
 Contains the information to add high scores and get the high scores.
@@ -85,4 +122,16 @@ Methods for the HighScores class are:
 * GetHighScores - gets high scores from the file
 
 ## Game Controller
-asdf
+Manages game logic and game control flow
+
+Properties include:
+* Floors - a list of floors to be played in a single game
+* Setting - records the difficulty of a single game
+
+Methods include:
+* GameController - a constructor that instantiates game pieces
+* AttackResult - records the result of an attack
+* IsGameOver - returns whether an endgame condition has been met
+* Setup - populates each floor in floors according to the population logic
+* Serialize - writes game state to a file
+* Deserialize - reads game state from a file
