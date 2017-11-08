@@ -2,7 +2,7 @@
 * Player choice of arrow or WASD keys: player moves up, left, down, or right (stop-motion until animation is implemented)
 * Space: player swings stick
 * Mouse click: Use Items in inventory (advanced)
-* Item acquisition is automatic--if an item is dropped after a kill, it is deposited in the Player's inventory
+* Item acquisition is automatic--if an item is dropped after a kill, it appears in the Player's inventory
 
 # Scoring
 * 100 points per Enemy killed
