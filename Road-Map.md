@@ -15,6 +15,7 @@
 |6|Enemy motion algorithm (targeting movement in short bursts)|Name|Not Started|
 |7|Enemies attack|Name|Not Started|
 |8|Cheat Mode|Name|Not Started|
+|9|Autosave|East|Not Started|
 
 ## Beta Milestones (Not Started: Due 11/20/2017)
 |Feature|Priority|
