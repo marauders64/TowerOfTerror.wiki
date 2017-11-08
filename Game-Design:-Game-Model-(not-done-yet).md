@@ -72,7 +72,18 @@ Instance variables/properties for Item include:
 * Type - returns the PowerUp type of each item
 
 ## High Scores
-Jon will fill this out
+Contains the information to add high scores and get the high scores.
+
+Instance Variables for the HighScores class are as follows:
+* Scores - a list of string indexes that holds the name and score of the high scores
+* reader - a StreamReader to read the file the high scores are stored on
+* writer - a StreamWriter to write to the file the high scores are stored on
+* LeaderBoard - the HighScores singleton instance
+
+Methods for the HighScores class are:
+* HighScores - the constructor
+* AddHighScore - adds high scores to Scores and the file 
+* GetHighScores - gets high scores from the file
 
 ## Game Controller
 asdf
