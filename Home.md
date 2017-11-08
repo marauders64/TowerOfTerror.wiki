@@ -5,7 +5,7 @@
 
 # Game Design
 [Game Design Categories](https://github.com/marauders64/TowerOfTerror/wiki/Game-Design)  
-[Game Specification](https://github.com/marauders64/TowerOfTerror/wiki/Game-Specification-Document)  
+[Game Specification](https://github.com/marauders64/TowerOfTerror/wiki/Game-Specification)  
 [Road Map](https://github.com/marauders64/TowerOfTerror/wiki/Road-Map)  
 
 # Journals
