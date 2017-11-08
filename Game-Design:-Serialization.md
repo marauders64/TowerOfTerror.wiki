@@ -1,8 +1,3 @@
-# To Do List
-* Each object should convert its current data into a format that can be written to AND read from a file whenever its Serialize/Deserialize methods are called. The file manipulation does not occur here.
-* Also, include links to the relevant source code files in the ToT repo.
-* If additional help is needed, see 4.3.1.3.2 of the sample Game Specification Document.
-
 # Save Plan
 * Player clicks button and supplies a filename and path
 * btnSave_Click(...) calls gamecontroller's Save() method
@@ -30,4 +25,3 @@
 * [GameController](https://github.com/marauders64/TowerOfTerror/blob/master/Model/GameController.cs)
 * [Item](https://github.com/marauders64/TowerOfTerror/blob/master/Model/Item.cs)
 * [Level](https://github.com/marauders64/TowerOfTerror/blob/master/Model/Level.cs)
-* 
