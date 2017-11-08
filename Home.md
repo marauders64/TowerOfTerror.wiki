@@ -10,8 +10,8 @@
 
 # Journals
 [East Journal](https://github.com/marauders64/TowerOfTerror/wiki/Journal:-East)  
-[Mauk Journal](https://github.com/marauders64/TowerOfTerror/wiki/Mauk-Journal)  
-[Santana Journal](https://github.com/marauders64/TowerOfTerror/wiki/Santana-Journal)
+[Mauk Journal](https://github.com/marauders64/TowerOfTerror/wiki/Journal:-Mauk)  
+[Santana Journal](https://github.com/marauders64/TowerOfTerror/wiki/Journal:-Santana)
 
 # Random Stuff
 ## Scratchpad
