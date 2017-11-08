@@ -4,7 +4,7 @@
 * High Scores: Mauk
 
 # Feature Releases
-## Alpha Milestones (due 11/12/2017)
+## Alpha Milestones (Not Started: Due 11/12/2017)
 |Feature|Priority|
 |-|-|
 |Display title, about, and help screens|1|
@@ -17,7 +17,7 @@
 |Enemy motion algorithm (targeting movement in short bursts)|8|
 |Enemies attack|9|
 
-## Beta Milestones (due 11/20/2017)
+## Beta Milestones (Not Started: Due 11/20/2017)
 |Feature|Priority|
 |-|-|
 |Save/Load functional|1|
@@ -29,7 +29,7 @@
 |Player movement responds to key strokes|7|
 |Enemies execute movement algorithms independently|8|
 
-## Release Candidate (11/29/2017)
+## Release Candidate (Not Started: Due 11/29/2017)
 |Feature|Priority|
 |-|-|
 |Boss level functional|1|
