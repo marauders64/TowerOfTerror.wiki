@@ -1,7 +1,7 @@
 # Development Assignments
-* Model: Santana?
-* Save/Load: not Mauk, probably East
-* High Scores: Mauk?
+* Model: Santana
+* Save/Load: East
+* High Scores: Mauk
 
 # Feature Releases
 ## Alpha Milestones (due 11/12/2017)
