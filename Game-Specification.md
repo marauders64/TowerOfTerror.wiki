@@ -42,7 +42,7 @@ In return, the score is set to 0, and the game will not save.
 
 # Sketch
 ToT Game Screen Concept:
-![Tot Game Screen](https://github.com/marauders64/TowerOfTerror/blob/master/ToT.gamescreen.jpg)
+[ToT Game Screen Concept:](https://github.com/marauders64/TowerOfTerror/blob/master/Hub/ToT.gamescreen.jpg)
 
 ToT Title Screen Concept:
 ![ToT Title Screen](https://github.com/marauders64/TowerOfTerror/blob/master/ToT.titlescreen.jpg)
