@@ -17,5 +17,8 @@ This is Heather East's journal for Tower of Terror.
 ||Completed Game Specs document||
 ||Completed Serialization document||
 ||Began Model unit tests|total: 2 hrs.|
-|||Grand total: 10 hrs.|
+|11/11/2017|Implemented GameController's Save() method
+||Began ISerializable unit tests
+||Worked on Game Specs document updates
+|||Grand total: 12 hrs.|
 
