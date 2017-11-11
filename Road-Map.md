@@ -4,7 +4,7 @@
 * High Scores: Mauk
 
 # Feature Releases
-## Alpha Milestones (Not Started: Due Monday, 11/13/2017)
+## Alpha Milestones (In Progress: Due Monday, 11/13/2017)
 |Priority|Feature|Developer|Status|
 |-|-|-|-|
 |1|Display opening window|Santana|Not Started|
@@ -13,7 +13,7 @@
 |4|Moving/attacking functional|Mauk|Not Started|
 |5|Enemy moving (wander/targeting) and attacking|Mauk|Not Started|
 |6|Cheat Mode|Santana|Not Started|
-|7|Autosave|East|Not Started|
+|7|Autosave|East|In progress|
 
 ## Beta Milestones (Not Started: Due Monday, 11/20/2017)
 |Priority|Feature|Developer|Status|
