@@ -27,7 +27,7 @@ Cheat mode is for developer's (and instructor's) eyes only.
 
 
 # Sketch
-![Tot Game Screen](https://github.com/marauders64/TowerOfTerror/blob/master/ToT.gamescreen.jpg)
+![ToT Game Screen Concept:](https://github.com/marauders64/TowerOfTerror/blob/master/ToT.gamescreen.jpg)
 
 ToT Title Screen Concept:
 ![ToT Title Screen Concept](https://github.com/marauders64/TowerOfTerror/blob/master/Hub/ToT.titlescreen.jpg)
