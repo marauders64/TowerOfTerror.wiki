@@ -5,5 +5,5 @@ This is the journal of Jonathan Mauk as he creates TowerOfTerror
 | 11/1 | Created the needed classes and methods page and added the basics to it. | 1.5 Hours |
 | 11/6 | Added HighScores class and Unit testing for it. | 1 Hour |
 | 11/7 | Added some instance variables to HighScores and added to the High Score page of the wiki. | 1 Hour |
-| 11/11 | Added Move() to the Entity class and implemented attack on the Model level. | 1.5 Hours | 
-| | Total Time Spent | 5 Hours |
+| 11/11 | Added Move() to the Entity class and implemented attack on the Model level. Added an UpdatePosition method to game controller as well as implemented basic IsDead() | 2 Hours | 
+| | Total Time Spent | 5.5 Hours 
