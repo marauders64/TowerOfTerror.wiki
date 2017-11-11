@@ -39,3 +39,35 @@ In return, the score is set to 0, and the game will not save.
      1. Enemies on 2nd floor: random wandering until Player comes within 150 pixels, which will trigger Targeting behavior
      2. Enemies on 3rd floor: random wandering unless Player comes within the Enemy's line of vision, triggering Targeting behavior
      3. Boss: attack and retreat behavior, and an increase of speed after each successful hit by Player
+
+# Sketch
+ToT Game Screen Concept:
+![Tot Game Screen](https://github.com/marauders64/TowerOfTerror/blob/master/ToT.gamescreen.jpg)
+
+ToT Title Screen Concept:
+![ToT Title Screen](https://github.com/marauders64/TowerOfTerror/blob/master/ToT.titlescreen.jpg)
+
+# Features
+## C-level
+* Title Screen
+* About Screen
+* Help Screen
+* Scoring
+* Difficulty
+* Autosave
+* Cheat Mode
+* High Scores
+## B-level
+* Sounds
+* Levels
+* Save Button
+## A-level
+* Powerups
+* Final level = Boss Battle
+* Character Choice
+## EC
+* Weapon Variety
+* Networking
+
+# Technical Aspects
+This project will run on Windows 10 Desktops. It uses WPF to construct a GUI for the game. The title screen will have buttons to start a New Game, load a game state from a file, and view a brief tutorial (Help) and programmer credits (About).
