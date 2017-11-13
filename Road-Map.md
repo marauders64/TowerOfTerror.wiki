@@ -7,8 +7,8 @@
 ## Alpha Milestones (In Progress: Due Monday, 11/13/2017)
 |Priority|Feature|Developer|Status|
 |-|-|-|-|
-|1|Display opening window|Santana|Not Started|
-|2|Display title, about, and help screens|Santana|Not Started|
+|1|Display opening window|Santana|Completed|
+|2|Display title, about, and help screens|Santana|In progress|
 |3|Difficulty levels functional|East|In Progress|
 |4|Moving/attacking functional|Mauk|Not Started|
 |5|Enemy moving (wander/targeting) and attacking|Mauk|Not Started|
