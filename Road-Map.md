@@ -9,7 +9,7 @@
 |-|-|-|-|
 |1|Display opening window|Santana|Not Started|
 |2|Display title, about, and help screens|Santana|Not Started|
-|3|Difficulty levels functional|East|Not Started|
+|3|Difficulty levels functional|East|In Progress|
 |4|Moving/attacking functional|Mauk|Not Started|
 |5|Enemy moving (wander/targeting) and attacking|Mauk|Not Started|
 |6|Cheat Mode|Santana|Not Started|
