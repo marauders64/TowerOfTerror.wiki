@@ -24,6 +24,11 @@
 |4|Sound effects functional|Name|Not Started|
 |5|Animation/timers for motion functional|Name|Not Started|
 |6|Independent enemy movement algorithms|Name|Not Started|
+|7|Difficulty levels functional|East|In Progress|
+|8|Moving/attacking functional|Mauk|In Progress|
+|9|Enemy moving (wander/targeting) and attacking|Mauk|In Progress|
+|10|Cheat Mode|Santana|In progress|
+|11|Autosave|East|In progress|
 
 ## Release Candidate (Not Started: Due Wednesday, 11/29/2017)
 |Priority|Feature|Developer|Status|
