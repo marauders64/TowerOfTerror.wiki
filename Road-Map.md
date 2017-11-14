@@ -10,8 +10,8 @@
 |1|Display opening window|Santana|Completed|
 |2|Display title, about, and help screens|Santana|In progress|
 |3|Difficulty levels functional|East|In Progress|
-|4|Moving/attacking functional|Mauk|Not Started|
-|5|Enemy moving (wander/targeting) and attacking|Mauk|Not Started|
+|4|Moving/attacking functional|Mauk|In Progress|
+|5|Enemy moving (wander/targeting) and attacking|Mauk|In Progress|
 |6|Cheat Mode|Santana|Not Started|
 |7|Autosave|East|In progress|
 
