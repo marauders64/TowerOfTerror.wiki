@@ -10,6 +10,9 @@
      4. Write each attribute to file, separating by a comma
      5. Loop through all objects in game starting with Level, calling local Serialize until all objects have been saved
 
+# Sample Save File
+ToTSave,GameController,TowerOfTerror.Model.Level,Easy,Level,0,Basic,Enemy,1,,1936693368,2018061516,5,5,100,Alive,Enemy,2,,1647856075,1549182574,5,5,100,Alive,Character,McCoy,,0,0,5,5,100,Alive,items
+
 # Load Plan
 * Player clicks Load Game option on Title Screen and chooses saved file (triggering Load flag)
 * Gamecontroller fetches specified file
