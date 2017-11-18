@@ -25,6 +25,6 @@ This is Heather East's journal for Tower of Terror.
 |11/16/2017|Save() buggy but works|1 hr.
 |11/18/2017|Work done on Load exception handling
 ||Work done on Load() implementation
-||Work done on Deserialize()|3.5 hrs
+||Work done on Deserialize()|total: 3.5 hrs
 |||Grand total: 17.25 hrs.|
 
