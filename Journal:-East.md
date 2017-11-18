@@ -23,6 +23,8 @@ This is Heather East's journal for Tower of Terror.
 ||Worked on Game Specs document updates|2 hrs.
 |11/13/2017|Serialize unit tests pass|0.75 hrs.
 |11/16/2017|Save() buggy but works|1 hr.
-|11/18/2017|Work done on Load() and Deserialize()|3 hrs
-|||Grand total: 16.75 hrs.|
+|11/18/2017|Work done on Load exception handling
+||Work done on Load() implementation
+||Work done on Deserialize()|3.5 hrs
+|||Grand total: 17.25 hrs.|
 
