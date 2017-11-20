@@ -9,4 +9,5 @@ This is Carlos Santana's journal for Tower of Terror.
 | 11.7 | Model/Github | 2 hrs. |
 | 11.12 | Begin Auxiliary Screens | 1 hr. |
 | 11.13 | Cheat Mode | 4 hrs. |
-| End | Total Work Done: | 16 hrs. |
+| 11.19 | Patchwork | 2 hrs. |
+| End | Total Work Done: | 18 hrs. |
