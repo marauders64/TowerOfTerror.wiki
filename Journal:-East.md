@@ -28,6 +28,8 @@ This is Heather East's journal for Tower of Terror.
 ||Implemented Deserialize() in several classes|total: 3.5 hrs
 |11/19/2017|Realized that an edge case broke a part of my Load algorithm
 ||Wrote some truly awful code in an attempt to correct the algorithm and avoid having to implement special-case logic
-||Finally discovered a method already in the C# library that will hopefully make things better|1 hr.
-|||Grand total: 18.25 hrs.|
+||Finally discovered a method already in the C# library that will hopefully make things better|
+||Worked on a better version of Load()|total: 3 hrs.
+|11/20/2017|
+|||Grand total: 20.25 hrs.|
 
