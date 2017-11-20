@@ -30,6 +30,8 @@ This is Heather East's journal for Tower of Terror.
 ||Wrote some truly awful code in an attempt to correct the algorithm and avoid having to implement special-case logic
 ||Finally discovered a method already in the C# library that will hopefully make things better|
 ||Worked on a better version of Load()|total: 3 hrs.
-|11/20/2017|
-|||Grand total: 20.25 hrs.|
+|11/20/2017|Finished implementing Load() and Deserialize()
+|Implemented user interface for Save() and Load()
+|Attempted to debug Load(), traced issue (I think) to a Model issue|total: 3 hrs.
+|||Grand total: 23.25 hrs.|
 
