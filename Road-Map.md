@@ -18,7 +18,8 @@
 ## Beta Milestones (Due Monday, 11/20/2017)
 |Priority|Feature|Developer|Status|
 |-|-|-|-|
-|1|Player Save/Load functional|East|Not Started|
+|1|Player Save functional|East|Completed|
+||Player Load functional|In Progress, Debugging
 |2|High Scores functional|Mauk|Completed|
 |3|Show end game screen|Santana|In Progress|
 |4|Independent enemy movement algorithms|Mauk|Not Started|
@@ -26,7 +27,7 @@
 |6|Moving/attacking functional|Mauk|Completed, Debugging|
 |7|Enemy moving (wander/targeting) and attacking|Mauk|Completed, Debugging|
 |8|Cheat Mode|Santana|Completed, Debug Phase|
-|9|Autosave|East|In progress|
+|9|Autosave|East|Requirement deleted|
 |10|High Scores Prompting on Title|Santana|Completed|
 
 ## Release Candidate (Due Wednesday, 11/29/2017)
