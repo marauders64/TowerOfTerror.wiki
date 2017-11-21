@@ -32,6 +32,7 @@ This is Heather East's journal for Tower of Terror.
 ||Worked on a better version of Load()|total: 3 hrs.
 |11/20/2017|Finished implementing Load() and Deserialize()
 ||Implemented user interface for Save() and Load()
-||Attempted to debug Load(), traced issue (I think) to a Model issue|total: 3 hrs.
-|||Grand total: 23.25 hrs.|
+||Attempted to debug Load(), traced issue (I think) to a Model issue
+||Unit tests pass except for two; enemy portion of Load() definitely still needs work|total: 4.5 hrs.
+|||Grand total: 24.75 hrs.|
 
