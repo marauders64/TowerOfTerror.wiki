@@ -39,7 +39,7 @@
 |4|High Scores functional|Mauk|In Progress|
 |5|Show end game screen|Santana|In Progress|
 |6|Difficulty levels functional|East|In Progress|
-|7|Inventory management functional|Santana|Not Started|
+|7|Inventory management (and unit tests) functional|Santana (tests by ?)|Not Started|
 |8|Item drops active|Santana|Not Started|
 |9|Item benefits active|Santana|Not Started|
 |10|Sound effects functional|Santana|Not Started|
