@@ -41,11 +41,11 @@
 |6|Difficulty levels functional|East|In Progress|
 |7|Inventory management functional|Santana|Not Started|
 |8|Item drops active|Santana|Not Started|
-|9|Item buffers active|Santana|Not Started|
+|9|Item benefits active|Santana|Not Started|
 |10|Sound effects functional|Santana|Not Started|
-|11|Animation/timers for motion functional|Mauk|Not Started|
+|11|Timers for motion functional|Mauk|Not Started|
 |12|Boss level functional|Mauk|Not Started|
-|13|Player Load functional|East|Debugging|
-|14|Moving/attacking functional|Mauk|Debugging|
+|13|Animations - include independent movement|Mauk|Not Started|
+|14|Player Load functional|East|Debugging|
 |15|Smart moving/attacking|Mauk|Debugging|
 |16|Cheat Mode|Santana|Debugging|
