@@ -19,7 +19,7 @@
 |Priority|Feature|Developer|Status|
 |-|-|-|-|
 |1|Player Save functional|East|Completed|
-||Player Load functional|In Progress, Debugging
+||Player Load functional|East|In Progress, Debugging
 |2|High Scores functional|Mauk|Completed|
 |3|Show end game screen|Santana|In Progress|
 |4|Independent enemy movement algorithms|Mauk|Not Started|
