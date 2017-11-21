@@ -33,20 +33,19 @@
 ## Release Candidate (Due Wednesday, 11/29/2017)
 |Priority|Feature|Developer|Status|
 |-|-|-|-|
-|1|Independent enemy movement algorithms|Mauk|Not Started|
-|2|Boss level functional|Mauk|Not Started|
-|2|High Scores functional|Mauk|In Progress|
-|3|Inventory management functional|Santana|Not Started|
-|3|Show end game screen|Santana|In Progress|
-|4|Items added to sidebar when collected|Santana|Not Started|
-|5|Items affect character status when clicked|Santana|Not Started|
-|5|Difficulty levels functional|East|In Progress|
-|6|Items disappear from inventory when used|Santana|Not Started|
-|7|Sound effects functional|Santana|Not Started|
-|8|Animation/timers for motion functional|Mauk|Not Started|
-|9|Moving/attacking functional|Mauk|Debugging|
-|10|Enemy moving (wander/targeting) and attacking|Mauk|Debugging|
-|11|Player Load functional|East|Debugging|
-|6|Moving/attacking functional|Mauk|Debugging|
-|7|Smart moving/attacking|Mauk|Debugging|
-|8|Cheat Mode|Santana|Debugging|
+|1|Moving/attacking functional|Mauk|Debugging|
+|2|Smart moving/attacking|Mauk|Debugging|
+|3|Independent enemy movement algorithms|Mauk|Not Started|
+|4|High Scores functional|Mauk|In Progress|
+|5|Show end game screen|Santana|In Progress|
+|6|Difficulty levels functional|East|In Progress|
+|7|Inventory management functional|Santana|Not Started|
+|8|Item drops active|Santana|Not Started|
+|9|Item buffers active|Santana|Not Started|
+|10|Sound effects functional|Santana|Not Started|
+|11|Animation/timers for motion functional|Mauk|Not Started|
+|12|Boss level functional|Mauk|Not Started|
+|13|Player Load functional|East|Debugging|
+|14|Moving/attacking functional|Mauk|Debugging|
+|15|Smart moving/attacking|Mauk|Debugging|
+|16|Cheat Mode|Santana|Debugging|
