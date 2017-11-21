@@ -19,11 +19,11 @@
 |Priority|Feature|Developer|Status|
 |-|-|-|-|
 |1|Player Save/Load functional|East|Not Started|
-|2|High Scores functional|Mauk|Not Started|
+|2|High Scores functional|Mauk|Completed|
 |3|Show end game screen|Santana|In Progress|
 |4|Independent enemy movement algorithms|Mauk|Not Started|
 |5|Difficulty levels functional|East|In Progress|
-|6|Moving/attacking functional|Mauk|In Progress|
+|6|Moving/attacking functional|Mauk|Completed|
 |7|Enemy moving (wander/targeting) and attacking|Mauk|In Progress|
 |8|Cheat Mode|Santana|Completed, Debug Phase|
 |9|Autosave|East|In progress|
