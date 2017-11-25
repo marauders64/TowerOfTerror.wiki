@@ -36,5 +36,7 @@ This is Heather East's journal for Tower of Terror.
 ||Unit tests pass except for two; enemy portion of Load() definitely still needs work|total: 4.5 hrs.
 |11/23/2017|Working through how Model works (for fixing Load())|1 hr. 
 |11/24/2017|Worked on fixing Load()|1 hr.
-|||Grand total: 26.75 hrs.|
+|11/25/2017|Fixed Load() crashing during a cold start||
+||Had to change a tiny bit of Model code (4 lines) to avoid having to re-design (I tapped into functionality that was already there)|total 2 hrs.
+|||Grand total: 28.75 hrs.|
 
