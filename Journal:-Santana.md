@@ -12,4 +12,5 @@ This is Carlos Santana's journal for Tower of Terror.
 | 11.19 | Patchwork | 2 hrs. |
 | 11.20 | Class Day | 1 hr. |
 | 11.24 | Cheat Mode + End Game | 1.5 hrs. |
-| End | Total Work Done: | 20.5 hrs. |
+| 11.27 | Items + GUI Items + Begin Sounds | 3 hrs. |
+| End | Total Work Done: | 23.5 hrs. |
