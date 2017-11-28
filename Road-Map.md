@@ -40,7 +40,7 @@
 |5|Show end game screen|Santana|In Progress|
 |6|Difficulty levels functional|East|In Progress|
 |7|Inventory management functional|Santana|Complete|
-|8|Item drops active|Santana|Complete|
+|8|Item drops active|Santana|Debugging|
 |9|Item benefits active|Santana|Complete|
 |10|Sound effects functional|Santana|Not Started|
 |11|Timers for motion functional|Mauk|Not Started|
