@@ -9,4 +9,5 @@ This is the journal of Jonathan Mauk as he creates TowerOfTerror
 | 11/13 | Added a keystroke event to the game that should move the character and enemies and updates the canvas. | 2 Hours |
 | 11/18 | Worked on the HighScores class and added a High score file to store highscores on. | 4 hours |
 | 11/20 | Finished player moving, added a player character image, added attacking and made entities disappear once they are dead. | 4 Hours |
-| | Total Time Spent | 15.5 Hours |
+| 11/27 | Worked on independent enemy movement and attacking. | 1 hour |
+| | Total Time Spent | 16.5 Hours |
