@@ -13,5 +13,6 @@ This is Carlos Santana's journal for Tower of Terror.
 | 11.20 | Class Day | 1 hr. |
 | 11.24 | Cheat Mode + End Game | 1.5 hrs. |
 | 11.27 | Items + GUI Items + Begin Sounds | 3 hrs. |
+| 11.28 | Items Debugging + Sounds Debugging | 3.5 hrs. |
 | | | |
-| End | Total Work Done: | 23.5 hrs. |
+| End | Total Work Done: | 27 hrs. |
