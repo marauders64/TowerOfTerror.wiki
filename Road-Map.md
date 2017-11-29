@@ -39,14 +39,15 @@
 |4|High Scores functional|Mauk|In Progress|
 |5|Show end game screen|Santana|In Progress|
 |6|Difficulty levels functional|Santana|Complete, Debugging|
-|7|Inventory management functional|Santana|Complete|
-|8|Item drops active|Santana|Debugging|
-|9|Item benefits active|Santana|Complete|
-|10|Sound effects functional|Santana|Not Started|
-|11|Timers for motion functional|Mauk|Not Started|
-|12|Boss level functional|Mauk|Not Started|
-|13|Animations - include independent movement|Mauk|Not Started|
-|14|Inventory Unit Tests|Santana|Not Started|
-|15|Player Load functional|East|Debugging|
-|16|Smart moving/attacking|Mauk|Debugging|
-|17|Cheat Mode|Santana|Debugging|
+|7|Move to next floor|East|Complete, Debugging
+|8|Inventory management functional|Santana|Complete|
+|9|Item drops active|Santana|Debugging|
+|10|Item benefits active|Santana|Complete|
+|11|Sound effects functional|Santana|Not Started|
+|12|Timers for motion functional|Mauk|Not Started|
+|13|Boss level functional|Mauk|Not Started|
+|14|Animations - include independent movement|Mauk|Not Started|
+|15|Inventory Unit Tests|Santana|Not Started|
+|16|Player Load functional|East|Debugging|
+|17|Smart moving/attacking|Mauk|Debugging|
+|18|Cheat Mode|Santana|Debugging|
