@@ -42,6 +42,7 @@ This is Heather East's journal for Tower of Terror.
 ||Got new levels working pretty smoothly|
 ||Added Items functionality to Save()|
 ||Worked on debugging Save and Load|total: 2.75
-|11/29/2017|Added Final level and something of a boss|0.25 hrs
+|11/29/2017|Added Final level and something of a boss|1 hr
+||Added Items to Character Serialize()/Deserialize()|
 |||Grand total: 31.5 hrs.|
 
