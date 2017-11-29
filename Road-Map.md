@@ -38,7 +38,7 @@
 |3|Independent enemy movement algorithms|Mauk|Not Started|
 |4|High Scores functional|Mauk|In Progress|
 |5|Show end game screen|Santana|In Progress|
-|6|Difficulty levels functional|East|In Progress|
+|6|Difficulty levels functional|Santana|Complete, Debugging|
 |7|Inventory management functional|Santana|Complete|
 |8|Item drops active|Santana|Debugging|
 |9|Item benefits active|Santana|Complete|
