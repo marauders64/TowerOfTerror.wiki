@@ -39,5 +39,8 @@ This is Heather East's journal for Tower of Terror.
 |11/25/2017|Fixed Load() crashing during a cold start||
 ||Had to change a tiny bit of Model code (4 lines) to avoid having to re-design (I tapped into functionality that was already there)|total 2 hrs.
 |11/28/2017|Tried to add Items to Save() but realized the Model design had shifted a bit|
-|||Grand total: 28.75 hrs.|
+||Got new levels working pretty smoothly|
+||Added Items functionality to Save()|
+||Worked on debugging Save and Load|total: 2.75
+|||Grand total: 31.5 hrs.|
 
