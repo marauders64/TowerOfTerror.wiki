@@ -22,3 +22,5 @@ This is Carlos Santana's journal for Tower of Terror.
 | x | Personal Report | 15 mins. |
 | | | |
 | End | Total Work Done: | 27 hrs. |
+
+(Hours not up to date as of the release candidate submission (Wednesday, November 29, 2017, 10 p.m.)
