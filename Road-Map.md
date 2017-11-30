@@ -35,7 +35,7 @@
 |-|-|-|-|
 |1|Moving/attacking functional|Mauk|Debugging|
 |2|Smart moving/attacking|Mauk|Debugging|
-|3|Independent enemy movement algorithms|Mauk|Not Started|
+|3|Independent enemy movement algorithms|Mauk|Completed|
 |4|High Scores functional|Mauk|In Progress|
 |5|Show end game screen|Santana|Completed|
 |6|Difficulty levels functional|Santana|Completed, Debugging|
