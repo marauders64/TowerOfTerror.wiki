@@ -44,9 +44,9 @@
 |9|Item drops active|Santana|Completed|
 |10|Item benefits active|Santana|Completed|
 |11|Sound effects functional|Santana|Completed, Debugging|
-|12|Timers for motion functional|Mauk|Not Started|
-|13|Boss level functional|Mauk|Not Started|
-|14|Animations - include independent movement|Mauk|Not Started|
+|12|Timers for motion functional|Mauk|Completed|
+|13|Boss level functional|East|Completed|
+|14|Animations - include independent movement|Mauk|Completed, Debugging|
 |15|Inventory Unit Tests|Santana|Not Started|
 |16|Player Load functional|East|Debugging|
 |17|Smart moving/attacking|Mauk|Debugging|
