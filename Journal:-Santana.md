@@ -19,4 +19,6 @@ This is Carlos Santana's journal for Tower of Terror.
 | 11.27 | Items + GUI Items + Begin Sounds | 3 hrs. |
 | 11.28 | Items Debugging + Sounds Debugging | 3.5 hrs. |
 | | | |
+| x | Personal Report | 15 mins. |
+| | | |
 | End | Total Work Done: | 27 hrs. |
