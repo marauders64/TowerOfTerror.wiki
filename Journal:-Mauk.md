@@ -10,4 +10,6 @@ This is the journal of Jonathan Mauk as he creates TowerOfTerror
 | 11/18 | Worked on the HighScores class and added a High score file to store highscores on. | 4 hours |
 | 11/20 | Finished player moving, added a player character image, added attacking and made entities disappear once they are dead. | 4 Hours |
 | 11/27 | Worked on independent enemy movement and attacking. | 1 hour |
-| | Total Time Spent | 16.5 Hours |
+| 11/28 | Worked on finishing up High Scores and continuous player movement; started working on animations. | 4 hours |
+| 11/29 | Finished implementing player and enemy moving animations. | 4 hours |
+| | Total Time Spent | 24.5 Hours |
