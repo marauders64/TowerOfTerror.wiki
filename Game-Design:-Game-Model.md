@@ -1,4 +1,4 @@
-![ToTModel](https://github.com/marauders64/TowerOfTerror/blob/master/ToTModel.png)
+![ToTModel](https://github.com/marauders64/TowerOfTerror/blob/master/ToTModel.cd)
 
 # Enumerations, Abstract Classes, and Interfaces
 ## Enum: Life
