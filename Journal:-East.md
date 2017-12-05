@@ -48,5 +48,6 @@ This is Heather East's journal for Tower of Terror.
 ||Updated paperwork for turning in Release Candidate|total: 4 hrs
 |12/4/2017|Fixed unit tests
 ||Save/Load debugging
-|||Grand total: 35.5 hrs.|
+||Load items still has random issues and I don't know why|total: 5 hrs.
+|||Grand total: 40.5 hrs.|
 
