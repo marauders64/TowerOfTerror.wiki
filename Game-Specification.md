@@ -8,15 +8,13 @@ Welcome to Tower of Terror, a fast-paced survival game designed to test your wit
 or die trying.
 
 # Controls
-* Player choice of arrow or WASD keys: player moves up, left, down, or right (stop-motion until animation is implemented)
-* Space: player swings stick
-* Mouse click: Use Items in inventory (advanced)
+* Player moves up, left, down, or right using the WASD keys
+* Space: player swings stick; if within range of an enemy, the enemy will lose health accordingly
 * Item acquisition is automatic--if an item is dropped after a kill, it appears in the Player's inventory
+* Click on an item button in the sidebar to use the corresponding item from the player's inventory.
 
 # Scoring
-* 100 points per Enemy killed
-* 50 points per Enemy pushed off ledge
-* Additional points added to total score for each point of Health remaining (perhaps with a multiplier) at the end of each Level
+* 50 points are earned for each enemy killed
 
 # Difficulty Levels
 * Easy: player starts with full Health
@@ -26,19 +24,16 @@ or die trying.
 # Cheat Mode
 ## Features
 All damage is canceled: the player cannot lose health.
-In return, the score is set to 0, and the game will not save.
+In return, the score is set to 0, players cannot use items, and the game will not save.
 
 ## Activating Cheat Mode
-* Hidden mode
-* Toggle cheat mode by pressing the 'C' key on the Title Screen.
+* Toggle cheat mode by clicking the empty space between "High Scores" and "Enter Name". That empty space is actually a button.
+* The game is in Cheat Mode if the "Start Game" button turns yellow (normally it's baby-blue)
 
 # AI
-* Will respond to Player moves in a stop-motion fashion until we are able to implement animation
-* Enemies on 1st floor: pure random wandering.
-* As we are able: 
-     1. Enemies on 2nd floor: random wandering until Player comes within 150 pixels, which will trigger Targeting behavior
-     2. Enemies on 3rd floor: random wandering unless Player comes within the Enemy's line of vision, triggering Targeting behavior
-     3. Boss: attack and retreat behavior, and an increase of speed after each successful hit by Player
+* Enemies move randomly at each tick of the timer.
+* As the character gets closer, the enemies begin to move towards the character.
+* Final boss always targets the character and is also stronger and tougher to kill
 
 # Sketch
 ToT Game Screen Concept:
@@ -54,7 +49,6 @@ ToT Title Screen Concept:
 * Help Screen
 * Scoring
 * Difficulty
-* Autosave
 * Cheat Mode
 * High Scores
 ## B-level
@@ -64,10 +58,6 @@ ToT Title Screen Concept:
 ## A-level
 * Powerups
 * Final level = Boss Battle
-* Character Choice
-## EC
-* Weapon Variety
-* Networking
 
 # Technical Aspects
-This project will run on Windows 10 Desktops. It uses WPF to construct a GUI for the game. The title screen will have buttons to start a New Game, load a game state from a file, and view a brief tutorial (Help) and programmer credits (About).
+This project runs on Windows 10 Desktops. It uses WPF to construct a GUI for the game. The title screen will have buttons to start a New Game, load a game state from a file, and view a brief tutorial (Help) and programmer credits (About).
