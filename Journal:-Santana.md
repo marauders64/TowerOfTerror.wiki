@@ -20,8 +20,6 @@ This is Carlos Santana's journal for Tower of Terror.
 | 11.28 | Items Debugging + Sounds Debugging | 3.5 hrs. |
 | | | |
 | 12.4 | Update GitHub, comment code, final release | 3 hrs. |
-| x | Personal Report | 15 mins. |
+| 12.4 | Personal Report | 1 hr. |
 | | | |
-| End | Total Work Done: | 30 hrs. |
-
-(Hours not up to date as of the final release submission (Monday, December 4, 2017, 10 p.m.)
+| End | Total Work Done: | 31 hrs. |
