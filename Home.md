@@ -1,4 +1,4 @@
-![Game Title](https://github.com/marauders64/TowerOfTerror/blob/master/Hub/Cool%20Text%20-%20Tower%20of%20Terror%20265017376899504.png)
+![Game Title](https://github.com/marauders64/TowerOfTerror/blob/master/images/Title%20Screen.PNG)
 
 # Game Proposal
 [Game Proposal](https://github.com/marauders64/TowerOfTerror/wiki/Game-Proposal)  
