@@ -46,5 +46,7 @@ This is Heather East's journal for Tower of Terror.
 ||Added Items to Character Serialize()/Deserialize()|
 ||Fixed Load issues|
 ||Updated paperwork for turning in Release Candidate|total: 4 hrs
+|12/4/2017|Fixed unit tests
+||Save/Load debugging
 |||Grand total: 35.5 hrs.|
 
