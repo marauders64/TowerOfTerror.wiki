@@ -33,8 +33,8 @@
 ## Release Candidate (Due Wednesday, 11/29/2017; Debugging allowed until 12/4/2017)
 |Priority|Feature|Developer|Status|
 |-|-|-|-|
-|1|Moving/attacking functional|Mauk|Debugging|
-|2|Smart moving/attacking|Mauk|Debugging|
+|1|Moving/attacking functional|Mauk|Completed|
+|2|Smart moving/attacking|Mauk|Completed|
 |3|Independent enemy movement algorithms|Mauk|Completed|
 |4|High Scores functional|Mauk|Completed|
 |5|Show end game screen|Santana|Completed|
@@ -48,5 +48,4 @@
 |13|Boss level functional|East|Completed|
 |14|Animations - include independent movement|Mauk|Completed|
 |16|Player Load functional|East|Debugging|
-|17|Smart moving/attacking|Mauk|Debugging|
-|18|Cheat Mode|Santana|Completed|
+|17|Cheat Mode|Santana|Completed|
