@@ -14,4 +14,5 @@ This is the journal of Jonathan Mauk as he creates TowerOfTerror
 | 11/29 | Finished implementing player and enemy moving animations. | 4 hours |
 | 12/3 | Fixed player orientation when moving and improved how an attack hits. | 2 hours |
 | 12/4 | Fixed entities moving off screen and did bugfixing and added comments. | 3 hours |
-| | Total Time Spent | 29.5 Hours |
+|| Personal Report | .5 hours |
+| | Total Time Spent | 30 Hours |
